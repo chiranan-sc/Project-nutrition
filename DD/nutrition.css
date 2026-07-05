@@ -1,0 +1,571 @@
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+    background: rgb(126, 247, 179) !important;
+    padding: 12px 30px;
+}
+
+.logo{
+    text-decoration: none !important;
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.logo-img{
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    border-radius: 50%;
+    margin-right: 8px;
+}
+
+/* Cal */
+.logo-text-cal{
+    color: #000 !important;
+    font-size: 28px;
+    font-weight: 700 !important;
+}
+
+/* care */
+.logo-text-care{
+    color: orange !important;
+    font-size: 28px;
+    font-weight: 700 !important;
+}
+
+/* ดันเมนูไปขวาสุด */
+.navbar-collapse{
+    justify-content: flex-end;
+}
+
+.navbar-nav{
+    margin-left: auto !important;
+    text-align: right;
+}
+
+.nav-item{
+    margin-left: 15px;
+}
+
+.nav-link{
+    color: #000 !important;
+    font-size: 18px;
+    font-weight: 600 !important;
+}
+
+.nav-link:hover{
+    color: #000 !important;
+    background: #fff;
+    border-radius: 5px;
+}
+
+#ocr-section,
+#search-section{
+    display: none;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 991px){
+
+    /* Calcare ยังหนาและสีเดิม */
+    .logo-text-cal{
+        font-size: 24px;
+        font-weight: 700 !important;
+        color: #000 !important;
+    }
+
+    .logo-text-care{
+        font-size: 24px;
+        font-weight: 700 !important;
+        color: orange !important;
+    }
+
+    /* เมนูชิดขวา */
+    .navbar-collapse{
+        text-align: right;
+    }
+
+    .navbar-nav{
+        align-items: flex-end;
+    }
+
+    .nav-item{
+        margin: 8px 0;
+    }
+}
+
+/* =========================
+   FORM USER
+========================= */
+
+.form-container{
+    margin-top: 120px;
+    text-align: center;
+}
+
+.form-container header{
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.input-box label,
+.gender-box h3{
+    font-size: 16px;
+}
+
+.input-box input{
+    text-align: center;
+}
+
+.input-box{
+    margin-bottom: 20px;
+}
+
+.gender-box{
+    margin-bottom: 20px;
+}
+
+.gender-option{
+    display: flex;
+    justify-content: center;
+    gap: 120px;
+}
+
+.gender{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.form button{
+    background: rgb(56, 138, 91);
+    border: none;
+    padding: 10px 30px;
+    font-size: 16px;
+    margin-top: 20px;
+}
+
+.form button:hover{
+    background: rgb(40, 105, 68);
+}
+
+/* =========================
+   BMR RESULT
+========================= */
+
+#cal-bnr{
+    margin-top: 40px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#cal-bnr h4{
+    line-height: 2;
+    font-size: 20px;
+}
+
+/* =========================
+   MODE SELECT
+========================= */
+
+.mode-select{
+    text-align: center;
+    margin-top: 100px;
+    margin-bottom: 40px;
+}
+
+.mode-title{
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.mode-options{
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.mode-options label{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.mode-options input[type="radio"]{
+    margin-right: 8px;
+}
+
+/* =========================
+   OCR SECTION
+========================= */
+
+#ocr-section{
+    text-align: center;
+}
+
+#ocr-section h2{
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+#image{
+    font-size: 16px;
+}
+
+#image::file-selector-button{
+    font-size: 16px;
+    padding: 8px 15px;
+}
+
+#ocr-section .btn-success{
+    background: rgb(56, 138, 91);
+    border: none;
+    padding: 10px 30px;
+    font-size: 16px;
+}
+
+#ocr-section .btn-success:hover{
+    background: rgb(40, 105, 68);
+}
+
+/* =========================
+   SEARCH SECTION
+========================= */
+
+#search-section{
+    text-align: center;
+}
+
+#search-section h2{
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.search-input{
+    width: 30%;
+    height: 50px;
+    font-size: 16px;
+    padding: 10px;
+}
+
+.search-wrapper{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: nowrap; 
+}
+
+.search-input{
+    width: 350px;
+    height: 50px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.btn-search,
+.btn-add-food{
+    width: 140px;
+    height: 50px;
+    border: none;
+    border-radius: 5px;
+    background: rgb(56, 138, 91);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    margin: 0;
+}
+
+.btn-search:hover,
+.btn-add-food:hover{
+    background: rgb(40, 105, 68);
+}
+
+/* Dropdown รายการอาหาร */
+.suggest-box{
+    position: absolute;
+    top: 60px;          /* อยู่ใต้ช่องค้นหา */
+    left: 0;
+    width: 350px;       /* เท่ากับช่องค้นหา */
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+
+    max-height: 320px;  /* ประมาณ 8 รายการ */
+    overflow-y: auto;   /* เกิน 8 รายการให้เลื่อน */
+
+    z-index: 999;
+    text-align: left;
+}
+
+/* แต่ละรายการ */
+.suggest-item{
+    padding: 10px 15px;
+    cursor: pointer;
+    border-bottom: 1px solid #eee;
+}
+
+.suggest-item:last-child{
+    border-bottom: none;
+}
+
+.suggest-item:hover{
+    background: #f5f5f5;
+}
+
+/* =========================
+   SEARCH RESULT
+========================= */
+
+#result{
+    max-width:900px;
+    margin:60px auto;
+    background:#f1f1f1;
+    padding:30px;
+
+    border-radius:12px;
+    text-align:center;
+    box-shadow:0 4px 10px rgba(0,0,0,.1);
+    white-space:pre-wrap;
+    line-height:1.8;
+}
+
+#result h2{
+    font-size:28px;
+    font-weight:bold;
+}
+
+#result p{
+    font-size:17px;
+}
+
+#result h4{
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#result table th{
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+}
+
+#result table td{
+    font-size: 16px;
+    text-align: center;
+}
+
+/* =========================
+   TABLE FOOD TODAY
+========================= */
+.answere{
+    max-width:1000px;
+    margin:80px auto !important;
+}
+
+.answere h3{
+    margin-top: 40px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.answere table{
+     width:90%;
+    margin:20px auto;
+}
+
+.answere table th{
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.answere table td{
+    font-size: 16px;
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* =========================
+   DELETE BUTTON
+========================= */
+
+.btn-danger{
+    font-size: 16px !important;
+}
+
+.btn-danger:hover{
+    background: #a50000 !important;
+    border-color: #a50000 !important;
+}
+
+/* =========================
+   SUMMARY
+========================= */
+
+.answere h4{
+    margin-top: 100px;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.remain-title{
+    margin-top: 40px;
+}
+
+.table-striped td{
+    text-align: center;
+    font-size: 16px;
+}
+
+/* =========================
+   REMAIN NUTRITION
+========================= */
+
+.table-success td{
+    text-align: center;
+    font-size: 16px;
+}
+
+/* สีสถานะ */
+
+.text-positive{
+    color: #ffc107;
+    font-weight: bold;
+}
+
+.text-good{
+    color: green;
+    font-weight: bold;
+}
+
+.text-negative{
+    color: red;
+    font-weight: bold;
+}
+
+/* =========================
+   GUIDE
+========================= */
+
+#guide{
+    margin-top: 100px;
+}
+
+#guide h3{
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#guide ul{
+    list-style: none;
+    padding: 20px;
+}
+
+#guide li{
+    max-width: 620px;
+    margin: 0 auto 25px auto;
+    text-align: left;
+    font-size: 16px;
+    line-height: 2;
+}
+
+#loading{
+    display: none;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 30px;
+}
+
+.ocr-upload{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:80px;
+    margin:40px 0;
+}
+
+.file-select{
+    display:flex;
+    align-items:center;
+    gap:10px;     
+}
+
+#image{
+    width:auto;
+}
+
+/* =========================
+   ปุ่ม เลือกไฟล์อ
+========================= */
+.btn-select-file{
+    background: rgb(56, 138, 91);
+    color:#fff;
+    padding:10px 30px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:500;
+}
+
+.btn-select-file:hover{
+    background: rgb(40, 105, 68);
+}
+
+#file-name{
+    font-size:16px;
+    color:#555;
+    min-width:180px;
+    text-align:left;
+}
+
+/* สีสารอาหารที่กินวันนี้ <, > หรือ =  ค่า BMR */
+tr.status-low td{
+    background:#fff3cd !important;
+}
+
+tr.status-equal td{
+    background:#d1e7dd !important;
+}
+
+tr.status-high td{
+    background:#f8d7da !important;
+}
+
+@media(max-width:768px){
+
+    .search-wrapper{
+        gap: 5px;
+    }
+
+    .search-input{
+        width: 180px;
+        height: 50px;
+    }
+
+    .btn-search,
+    .btn-add-food{
+        width: 110px;
+        height: 50px;
+        font-size: 14px;
+    }
+
+}

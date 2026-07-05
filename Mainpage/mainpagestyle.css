@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap');
+* 
+{
+	font-family: 'Montserrat', sans-serif;
+    margin: 0px;
+    padding: 10;
+   
+
+}
+
+body {
+    background: rgb(255, 255, 255);
+}
+
+
+
+/*******************navbar ด้านบน*********************************************/
+nav {
+    position: fixed;
+    top: 0;
+    bottom: 0px;
+    height: 2.0cm; 
+    right: 0cm;
+    width: 100%; /*เพิ่ม width: 100%; เพื่อให้ Navbar ครอบคลุมทั้งความกว้างของหน้าเว็บ*/
+
+    /* width: 280px; */
+    background: #ffffff;
+    /*overflow: hidden;
+    transition: 1s;*/
+   
+  }
+
+  .navbar-light{
+    background-color: rgb(126, 247, 179);
+    }
+  
+
+.logo img {
+    width: 1.6cm;
+    height: 1.6cm;
+    border-radius: 50%;
+    margin-right: 100cm;
+    margin-top: 0.1cm;
+  }
+
+  /*ตัวอักษร Calcare บน navbar*/
+  a {
+    position: relative;
+    /*width: 100px; */
+    font-size: 30px;
+    font:rgb(0, 0, 0);
+    display: flex;
+    padding: -15px;
+    margin-left: 2px;
+    font-weight: bold; 
+    
+  }
+  
+   /*ตัวอักษร หน้าหลัก ข้อมูลของคุณ คำนวณโภชนาการ บน navbar*/
+.navbar-nav a {
+	font-size: 16px;
+	text-transform: uppercase;
+    font-weight: bold; /* ให้ตัวอักษรเป็นตัวหนา */  
+    color: #000;  /* สีของข้อความ */  
+	
+}
+
+  /******************************************************/
+
+  /* Main Body Section ข้อความโภชนาการใน 1 วัน */
+.main-body{
+    width: 100%;
+    padding: 50px;
+    text-align: center;
+
+    margin-top: 80px;
+    margin-bottom: -30px;/*ความห่างข้อความด้านล่าง*/
+    
+  }
+
+/*********************************************************/
+
+.date-input{
+  display: flex;
+  justify-content: flex-end;
+  /*float: right; ทำให้ชิดขวา */
+  height: 0px;  /* ปรับระดับความสูง */
+  width: 200px; /* กำหนดความกว้าง */
+  padding: 10px;  /* เพิ่มพื้นที่ภายใน */
+  /*margin-right: 40px;  เพิ่มช่องว่างจากขอบขวา */
+  /*margin-left: 1200px; ปฎิทินชิดขวา*/
+  margin-left: 650px; /*ปฎิทินตรงกลาง*/
+  margin-bottom: 20px;
+}
+
+/********************************************************/
+/*middle table ตาราง*/
+.attendance{
+  margin-top: 20px;
+  text-transform: capitalize;
+  
+}
+/*ิbackground ตาราง*/
+.attendance-list{
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.1);
+}
+.table{
+  border-collapse: collapse;
+  margin: 25px 0;
+  font-size: 15px;
+  min-width: 100%;
+  overflow: hidden;
+  border-radius: 5px 5px 0 0;
+}
+
+table thead tr{
+  color: #fff;
+  background: #838483;
+  
+  /*text-align: center;*/
+  font-weight: bold;
+}
+
+
+
+
+.table th,
+.table td{
+  padding: 12px 15px;
+  position: relative;
+}
+
+.table tbody tr{
+  border-bottom: 1px solid #ddd;
+}
+.table tbody tr:nth-of-type(odd){
+  background: #f3f3f3;
+}
+.table tbody tr.active{
+  font-weight: bold;
+  color: #4AD489;
+}
+.table tbody tr:last-of-type{
+  border-bottom: 2px solid #000000;
+}
+
+
+  

@@ -1,0 +1,42 @@
+using system;
+
+class Name {
+
+ console.writeline("Enter your name");
+string name = console.ReadLine();
+consol.WriteLine($"Hello, {name}");
+
+
+console.writeline("Enter name Animal");
+string animal = console.Readline();
+console.WriteLine($ "Hello, {animal}");
+
+console.WriteLine("Enter Number 1: ");
+Int num1 = console.ReadLine("");
+
+console.writeline(Enter Number 2: );
+Int num2 = console.readline("");
+console.writeline($ "summit = {num1 + num 2} ");
+
+}
+
+static void Main(){
+
+}
+
+static void Hose(){
+
+}
+
+static int Kim (int a, int b){
+
+}
+
+static double Gpa (double scoretest) {
+
+}
+
+
+static faolt Des (foalt das){
+
+}
