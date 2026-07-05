@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Database
+*.bacpac
+
+# Excel
+*.xls
+*.xlsx
+
+# Temporary files
+*.tmp
+
+# Windows
+Thumbs.db
+Desktop.ini
