@@ -429,6 +429,23 @@
     margin-top: 40px;
 }
 
+/* กล่องสารอาหารคงเหลือ */
+.remain-box{
+    width: 100%;
+}
+
+.remain-box .remain-title{
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.remain-box table{
+    margin-bottom: 0;
+    border: 1px solid #a7a7a7;
+}
+
 .table-striped td{
     text-align: center;
     font-size: 16px;
@@ -447,16 +464,19 @@
 
 .text-positive{
     color: #ffc107;
+    border: 3px solid #000; 
     font-weight: bold;
 }
 
 .text-good{
     color: green;
+    border: 3px solid #000;
     font-weight: bold;
 }
 
 .text-negative{
     color: red;
+    border: 3px solid #000;
     font-weight: bold;
 }
 

@@ -656,20 +656,20 @@ function checkStatus(type, value, target) {
   }
 }
 
-function getStatusClass(status){
-    switch(status){
-        case "low":
-            return "status-low";
+function getStatusClass(status) {
+  switch (status) {
+    case "low":
+      return "status-low";
 
-        case "equal":
-            return "status-equal";
+    case "equal":
+      return "status-equal";
 
-        case "high":
-            return "status-high";
+    case "high":
+      return "status-high";
 
-        default:
-            return "";
-    }
+    default:
+      return "";
+  }
 }
 
 // คำเตือน: สารอาหารที่กินวันนี้ <, > หรือ =  ค่าที่แนะนำ
@@ -973,53 +973,56 @@ function renderSummaryTable() {
       </tr>
     </table>
 
-    <h4 class="remain-title">สารอาหารคงเหลือ</h4>
+    <div class="remain-box">
+      <h4 class="remain-title">สารอาหารคงเหลือ</h4>
 
-    <table class="table table-bordered">
+      <table class="table table-bordered">
 
-      <tr class="${getStatusClass(
-        checkStatus("calorie", totalNutrition.calorie, bmr),
-      )}">
-        <td>พลังงานคงเหลือ</td>
-        <td>${(bmr - totalNutrition.calorie).toFixed(2)}  กิโลแคลอรี่</td>
-      </tr>
+        <tr class="${getStatusClass(
+          checkStatus("calorie", totalNutrition.calorie, bmr),
+        )}">
+          <td>พลังงานคงเหลือ</td>
+          <td>${(bmr - totalNutrition.calorie).toFixed(2)}  กิโลแคลอรี่</td>
+        </tr>
 
-      <tr class="${getStatusClass(
-        checkStatus("fat", totalNutrition.fat, fullfatday1),
-      )}">
-        <td>ไขมันอิ่มตัวคงเหลือ</td>
-        <td>${(fullfatday1 - totalNutrition.fat).toFixed(2)}  กรัม</td>
-      </tr>
+        <tr class="${getStatusClass(
+          checkStatus("fat", totalNutrition.fat, fullfatday1),
+        )}">
+          <td>ไขมันอิ่มตัวคงเหลือ</td>
+          <td>${(fullfatday1 - totalNutrition.fat).toFixed(2)}  กรัม</td>
+        </tr>
 
-      <tr class="${getStatusClass(
-        checkStatus("protein", totalNutrition.protein, protienday),
-      )}">
-        <td>โปรตีนคงเหลือ</td>
-        <td>${(protienday - totalNutrition.protein).toFixed(2)}  กรัม</td>
-      </tr>
+        <tr class="${getStatusClass(
+          checkStatus("protein", totalNutrition.protein, protienday),
+        )}">
+          <td>โปรตีนคงเหลือ</td>
+          <td>${(protienday - totalNutrition.protein).toFixed(2)}  กรัม</td>
+        </tr>
 
-      <tr class="${getStatusClass(
-        checkStatus("carb", totalNutrition.carb, carbday),
-      )}">
-        <td>คาร์โบไฮเดรตคงเหลือ</td>
-        <td>${(carbday - totalNutrition.carb).toFixed(2)}  กรัม</td>
-      </tr>
+        <tr class="${getStatusClass(
+          checkStatus("carb", totalNutrition.carb, carbday),
+        )}">
+          <td>คาร์โบไฮเดรตคงเหลือ</td>
+          <td>${(carbday - totalNutrition.carb).toFixed(2)}  กรัม</td>
+        </tr>
 
-      <tr class="${getStatusClass(
-        checkStatus("sugar", totalNutrition.sugar, sugarday),
-      )}">
-        <td>น้ำตาลคงเหลือ</td>
-        <td>${(sugarday - totalNutrition.sugar).toFixed(2)}  กรัม</td>
-      </tr>
+        <tr class="${getStatusClass(
+          checkStatus("sugar", totalNutrition.sugar, sugarday),
+        )}">
+          <td>น้ำตาลคงเหลือ</td>
+          <td>${(sugarday - totalNutrition.sugar).toFixed(2)}  กรัม</td>
+        </tr>
 
-      <tr class="${getStatusClass(
-        checkStatus("sodium", totalNutrition.sodium, 2000),
-      )}">
-        <td>โซเดียมคงเหลือ</td>
-        <td>${(2000 - totalNutrition.sodium).toFixed(2)}  มิลลิกรัม</td>
-      </tr>
+        <tr class="${getStatusClass(
+          checkStatus("sodium", totalNutrition.sodium, 2000),
+        )}">
+          <td>โซเดียมคงเหลือ</td>
+          <td>${(2000 - totalNutrition.sodium).toFixed(2)}  มิลลิกรัม</td>
+        </tr>
 
-    </table>
+      </table>
+      
+    </div>
 
   `;
 }
